@@ -28,7 +28,7 @@ We are a small team, so we can’t spend much time doing support anymore :cry:.
 You’ll have better luck by going to our support channels like Discord. Can you please try it first? 
 If you can identify this as a bug, feel free to open up a new issue with a link to the original one, and we’ll gladly help you out.
 
-[Discord](https://discord.gg/meilisearch) 
+[Discord](https://discord.meilisearch.com) 
 [StackOverflow](https://stackoverflow.com/questions/tagged/meilisearch)
 
 Thanks for using Meilisearch!
